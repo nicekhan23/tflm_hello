@@ -1,0 +1,13 @@
+idf_component_register(SRCS
+    "main.cc"
+    "main_functions.cc"
+    "output_handler.cc"
+    "sine_model_data.cc"
+    "constants.cc"
+INCLUDE_DIRS
+    "."
+    tflm
+    tflm/tensorflow
+    tflm/tensorflow/lite
+    tflm/tensorflow/lite/micro
+)
